@@ -1,28 +1,259 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Shopping</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap">
     <link rel="stylesheet" href="projeto.css">
-    <title>Projeto Responsivo DEVCLUB</title>
+    <link rel="stylesheet" href="ilustracao.css">
+
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <div class="container">
-        <section class="sec-left">
-            <h1>Easy Shopping Via Mobile</h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora earum tempore minus magnam cum commodi, odio
-            sunt cumque pariatur eum itaque sit. Alias dolorem consequatur atque fugiat a. Arroze, repellendus.</p>
-            <button>Get Started</button>
+    <header class="cabecalho">
+        <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+            <span class="menu-botao__linha"></span>
+            <span class="menu-botao__linha"></span>
+            <span class="menu-botao__linha"></span>
+        </button>
+
+        <div class="menu-fundo" aria-hidden="true"></div>
+
+        <nav id="menu" class="menu" aria-label="Main navigation">
+            <a href="#inicio" aria-current="page" style="--ordem: 1">Home</a>
+            <a href="#trabalhos" style="--ordem: 2">Work</a>
+            <a href="#sobre" style="--ordem: 3">About</a>
+            <a href="#contato" style="--ordem: 4">Contact</a>
+        </nav>
+    </header>
+
+    <main id="inicio" class="hero">
+        <section class="hero-texto">
+            <div class="hero-texto__fundo" aria-hidden="true"></div>
+
+            <span class="selo entrada" style="--ordem: 1">
+                <span class="selo__ponto"></span>
+                New: one-tap checkout
+            </span>
+
+            <h1 class="titulo">
+                <span class="titulo__linha">
+                    <span class="palavra" style="--ordem: 2">Easy</span>
+                    <span class="palavra" style="--ordem: 3">Shopping</span>
+                </span>
+                <span class="titulo__linha">
+                    <span class="palavra" style="--ordem: 4">Via</span>
+                    <span class="palavra palavra--destaque" style="--ordem: 5">
+                        Mobile
+                        <svg class="rabisco" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true">
+                            <path d="M4 14 Q 50 4 100 10 T 196 7" pathLength="1" vector-effect="non-scaling-stroke" />
+                        </svg>
+                    </span>
+                </span>
+            </h1>
+
+            <p class="descricao entrada" style="--ordem: 6">
+                Discover thousands of products, compare prices in seconds and check out with a single tap.
+                Your favorite stores, now right in your pocket.
+            </p>
+
+            <div class="acoes entrada" style="--ordem: 7">
+                <a class="botao" href="#sobre">
+                    Get Started
+                    <svg class="botao__seta" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                </a>
+
+                <a class="link-video" href="#trabalhos">
+                    <span class="link-video__icone" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M9 7l8 5-8 5z" />
+                        </svg>
+                    </span>
+                    See how it works
+                </a>
+            </div>
+
+            <ul class="numeros entrada" style="--ordem: 8">
+                <li class="numero">
+                    <strong class="numero__valor" data-contador="25" data-sufixo="k+">25k+</strong>
+                    <span class="numero__legenda">Happy shoppers</span>
+                </li>
+                <li class="numero">
+                    <strong class="numero__valor" data-contador="1.2" data-casas="1" data-sufixo="k">1.2k</strong>
+                    <span class="numero__legenda">Partner brands</span>
+                </li>
+                <li class="numero">
+                    <strong class="numero__valor" data-contador="4.9" data-casas="1" data-sufixo="★">4.9★</strong>
+                    <span class="numero__legenda">App rating</span>
+                </li>
+            </ul>
         </section>
-        <section class="sec-right">
-            <header>
-                <a href="">Home</a>
-                <a href="">Work</a>
-                <a href="">About</a>
-                <a href="">Contact</a>
-            </header>
-            <img src="./assets/Illustration-3-3.svg" alt="logo">
+
+        <section class="hero-visual">
+            <svg class="ilustracao" viewBox="0 0 480 560" role="img" aria-labelledby="ilustracao-titulo">
+                <title id="ilustracao-titulo">Phone with a shopping app adding a t-shirt to the cart</title>
+
+                <defs>
+                    <radialGradient id="gradiente-brilho">
+                        <stop offset="0%" stop-color="#9499ea" stop-opacity="0.55" />
+                        <stop offset="100%" stop-color="#9499ea" stop-opacity="0" />
+                    </radialGradient>
+
+                    <linearGradient id="gradiente-celular" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#6b6a99" />
+                        <stop offset="100%" stop-color="#4a4970" />
+                    </linearGradient>
+
+                    <filter id="sombra-suave" x="-50%" y="-50%" width="200%" height="200%">
+                        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#505d7d" flood-opacity="0.18" />
+                    </filter>
+                </defs>
+
+                <g class="camada" data-parallax data-profundidade="0.3">
+                    <circle class="ilustracao__brilho" cx="245" cy="280" r="210" fill="url(#gradiente-brilho)" />
+                    <circle class="ilustracao__orbita" cx="245" cy="280" r="228" />
+                </g>
+
+                <ellipse class="ilustracao__sombra" cx="245" cy="528" rx="110" ry="12" />
+
+                <g class="camada" data-parallax data-profundidade="0.6">
+                    <g class="celular">
+                        <rect x="140" y="50" width="210" height="450" rx="36" fill="url(#gradiente-celular)" filter="url(#sombra-suave)" />
+                        <rect x="151" y="61" width="188" height="428" rx="26" fill="#f5f6fd" />
+                        <rect x="208" y="57" width="74" height="18" rx="9" fill="#56557e" />
+
+                        <rect x="165" y="94" width="72" height="8" rx="4" fill="#505d7d" opacity="0.85" />
+                        <rect x="165" y="108" width="48" height="6" rx="3" fill="#505d7d" opacity="0.3" />
+
+                        <g class="carrinho">
+                            <path d="M298 96h5l4 15h17l3-11h-21" fill="none" stroke="#505d7d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                            <circle cx="309" cy="116" r="2.2" fill="#505d7d" />
+                            <circle cx="321" cy="116" r="2.2" fill="#505d7d" />
+                        </g>
+
+                        <g class="contador">
+                            <circle cx="328" cy="94" r="8" fill="#ff7a8a" />
+                            <text class="contador__numero contador__numero--antes" x="328" y="94">2</text>
+                            <text class="contador__numero contador__numero--depois" x="328" y="94">3</text>
+                        </g>
+
+                        <rect x="165" y="128" width="160" height="28" rx="14" fill="#e6e8f7" />
+                        <circle cx="180" cy="141" r="5" fill="none" stroke="#9499ea" stroke-width="2" />
+                        <path d="M184 145l4 4" stroke="#9499ea" stroke-width="2" stroke-linecap="round" />
+                        <rect class="busca__texto" x="194" y="139" width="64" height="5" rx="2.5" fill="#9499ea" opacity="0.45" />
+
+                        <rect x="165" y="166" width="44" height="18" rx="9" fill="#9499ea" />
+                        <rect x="215" y="166" width="52" height="18" rx="9" fill="#e6e8f7" />
+                        <rect x="273" y="166" width="52" height="18" rx="9" fill="#e6e8f7" />
+
+                        <g class="cartao" style="--ordem: 1">
+                            <rect x="165" y="196" width="76" height="106" rx="14" fill="#ffffff" stroke="#eceef8" />
+                            <rect x="171" y="202" width="64" height="58" rx="10" fill="#e7e5ff" />
+                            <path d="M183 240c0-9 4-15 10-15l6 5c5 3 13 5 19 6c4 1 6 3 6 6v3h-41z" fill="#7b80e0" />
+                            <rect x="181" y="244" width="45" height="4" rx="2" fill="#ffffff" />
+                            <path d="M196 231l4-2M200 234l4-2" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+                            <rect x="173" y="268" width="40" height="5" rx="2.5" fill="#505d7d" opacity="0.25" />
+                            <text class="cartao__preco" x="173" y="290">$89</text>
+                            <circle cx="227" cy="286" r="9" fill="#9499ea" />
+                            <path d="M223 286h8M227 282v8" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+                        </g>
+
+                        <g class="cartao" style="--ordem: 2">
+                            <rect x="249" y="196" width="76" height="106" rx="14" fill="#ffffff" stroke="#eceef8" />
+                            <rect class="cartao__selecao" x="249" y="196" width="76" height="106" rx="14" fill="none" stroke="#9499ea" stroke-width="2" />
+                            <rect x="255" y="202" width="64" height="58" rx="10" fill="#ffe9e4" />
+                            <path d="M277 215L283 211Q287 217 291 211L297 215L305 223L299 229L297 227V251H277V227L275 229L269 223Z" fill="#ff8a7a" />
+                            <rect x="257" y="268" width="40" height="5" rx="2.5" fill="#505d7d" opacity="0.25" />
+                            <text class="cartao__preco" x="257" y="290">$29</text>
+                            <g class="botao-mais">
+                                <circle cx="311" cy="286" r="9" fill="#9499ea" />
+                                <path d="M307 286h8M311 282v8" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+                            </g>
+                        </g>
+
+                        <g class="cartao" style="--ordem: 3">
+                            <rect x="165" y="310" width="76" height="106" rx="14" fill="#ffffff" stroke="#eceef8" />
+                            <rect x="171" y="316" width="64" height="58" rx="10" fill="#e1f5ee" />
+                            <path d="M195 338v-4a8 8 0 0 1 16 0v4" fill="none" stroke="#3fb68b" stroke-width="3" stroke-linecap="round" />
+                            <rect x="187" y="338" width="32" height="24" rx="5" fill="#3fb68b" />
+                            <rect x="200" y="344" width="6" height="4" rx="1" fill="#ffffff" opacity="0.8" />
+                            <rect x="173" y="382" width="40" height="5" rx="2.5" fill="#505d7d" opacity="0.25" />
+                            <text class="cartao__preco" x="173" y="404">$64</text>
+                            <circle cx="227" cy="400" r="9" fill="#9499ea" />
+                            <path d="M223 400h8M227 396v8" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+                        </g>
+
+                        <g class="cartao" style="--ordem: 4">
+                            <rect x="249" y="310" width="76" height="106" rx="14" fill="#ffffff" stroke="#eceef8" />
+                            <rect x="255" y="316" width="64" height="58" rx="10" fill="#fff3d6" />
+                            <path d="M273 350v-6a14 14 0 0 1 28 0v6" fill="none" stroke="#f5b83d" stroke-width="4" stroke-linecap="round" />
+                            <rect x="268" y="344" width="9" height="15" rx="4" fill="#f5b83d" />
+                            <rect x="297" y="344" width="9" height="15" rx="4" fill="#f5b83d" />
+                            <rect x="257" y="382" width="40" height="5" rx="2.5" fill="#505d7d" opacity="0.25" />
+                            <text class="cartao__preco" x="257" y="404">$120</text>
+                            <circle cx="311" cy="400" r="9" fill="#9499ea" />
+                            <path d="M307 400h8M311 396v8" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+                        </g>
+
+                        <g class="finalizar">
+                            <rect x="165" y="430" width="160" height="40" rx="20" fill="#505d7d" />
+                            <text class="finalizar__texto" x="245" y="450">Checkout</text>
+                        </g>
+
+                        <circle class="toque" cx="311" cy="286" r="9" />
+                        <circle class="dedo" cx="311" cy="286" r="12" />
+                        <circle class="item-voando" cx="311" cy="286" r="7" fill="#ff8a7a" />
+                    </g>
+                </g>
+
+                <g class="camada" data-parallax data-profundidade="1.4">
+                    <g class="surgir-item" style="--ordem: 1">
+                        <g class="flutuante" style="--duracao: 6s; --atraso: -2s">
+                            <path d="M68 330v-8a15 15 0 0 1 30 0v8" fill="none" stroke="#7b80e0" stroke-width="5" stroke-linecap="round" />
+                            <rect x="48" y="330" width="70" height="78" rx="12" fill="#9499ea" filter="url(#sombra-suave)" />
+                            <circle cx="83" cy="366" r="13" fill="#ffffff" opacity="0.92" />
+                            <path d="M83 373l-8-8a5 5 0 0 1 8-6a5 5 0 0 1 8 6z" fill="#ff7a8a" />
+                        </g>
+                    </g>
+
+                    <g class="surgir-item" style="--ordem: 2">
+                        <g class="flutuante" style="--duracao: 5s; --atraso: -1s">
+                            <circle cx="88" cy="152" r="26" fill="#ffffff" filter="url(#sombra-suave)" />
+                            <path class="coracao" d="M88 162l-10-10a6.5 6.5 0 0 1 10-8a6.5 6.5 0 0 1 10 8z" fill="#ff7a8a" />
+                        </g>
+                    </g>
+
+                    <g class="surgir-item" style="--ordem: 3">
+                        <g class="flutuante" style="--duracao: 7s; --atraso: -3s">
+                            <g class="etiqueta">
+                                <path d="M372 96h66a8 8 0 0 1 8 8v32a8 8 0 0 1-8 8h-66l-16-24z" fill="#ff8a7a" filter="url(#sombra-suave)" />
+                                <circle cx="372" cy="120" r="4" fill="#ffffff" />
+                                <text class="etiqueta__texto" x="410" y="121">-30%</text>
+                            </g>
+                        </g>
+                    </g>
+
+                    <g class="surgir-item" style="--ordem: 4">
+                        <g class="flutuante" style="--duracao: 6.5s; --atraso: -4s">
+                            <rect x="326" y="406" width="130" height="52" rx="16" fill="#ffffff" filter="url(#sombra-suave)" />
+                            <text class="avaliacao__estrelas" x="342" y="426">★★★★★</text>
+                            <text class="avaliacao__texto" x="342" y="446">4.9 · 25k reviews</text>
+                        </g>
+                    </g>
+
+                    <path class="brilho brilho--1" d="M420 211Q420 220 429 220Q420 220 420 229Q420 220 411 220Q420 220 420 211Z" fill="#9499ea" />
+                    <path class="brilho brilho--2" d="M60 243Q60 250 67 250Q60 250 60 257Q60 250 53 250Q60 250 60 243Z" fill="#f5b83d" />
+                    <path class="brilho brilho--3" d="M404 324Q404 330 410 330Q404 330 404 336Q404 330 398 330Q404 330 404 324Z" fill="#ff8a7a" />
+                    <path class="brilho brilho--4" d="M116 462Q116 470 124 470Q116 470 116 478Q116 470 108 470Q116 470 116 462Z" fill="#9499ea" />
+                </g>
+            </svg>
         </section>
-    </div>
+    </main>
 </body>
 </html>
